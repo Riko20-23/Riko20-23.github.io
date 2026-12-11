@@ -1,0 +1,5 @@
+# Quando carichi un video su YouTube, aggiungi (senza i #):
+# - id: ABC123xyz      # la parte dopo "v=" nell'indirizzo di YouTube
+#   titolo:
+#     it: Il mio video
+#     en: My video

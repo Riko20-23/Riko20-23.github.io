@@ -1,0 +1,16 @@
+---
+layout: page
+lang: en
+title: Videos
+permalink: /en/videos/
+alternate: /video/
+intro: Long edits on YouTube, trailers on Instagram.
+---
+{% if site.data.video.size > 0 %}
+{% for v in site.data.video %}
+<h2>{{ v.titolo[page.lang] }}</h2>
+<iframe class="video" src="https://www.youtube-nocookie.com/embed/{{ v.id }}" title="{{ v.titolo[page.lang] }}" allowfullscreen loading="lazy"></iframe>
+{% endfor %}
+{% else %}
+<p>{{ site.data.ui.en.novideo }}</p>
+{% endif %}

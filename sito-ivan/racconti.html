@@ -1,0 +1,12 @@
+---
+layout: page
+lang: it
+title: Racconti
+permalink: /racconti/
+alternate: /en/stories/
+intro: Viaggi, corse e cose imparate per strada.
+---
+<div class="griglia">
+  {% assign articoli = site.posts | where: "lang", "it" %}
+  {% for post in articoli %}{% include scheda.html post=post %}{% endfor %}
+</div>

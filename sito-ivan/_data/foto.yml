@@ -1,0 +1,10 @@
+# Una voce per foto. Il file va in assets/foto/
+- file: segnaposto.svg
+  it: La tua prima foto
+  en: Your first photo
+- file: segnaposto.svg
+  it: La seconda
+  en: The second one
+- file: segnaposto.svg
+  it: La terza
+  en: The third one

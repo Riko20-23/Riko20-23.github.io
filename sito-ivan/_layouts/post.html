@@ -1,0 +1,13 @@
+---
+layout: default
+---
+{% assign ui = site.data.ui[page.lang] %}
+<article class="racconto">
+  <p class="meta">{{ page.categoria }}{% if page.luogo %} · {{ page.luogo }}{% endif %} · {{ page.date | date: "%d/%m/%Y" }}</p>
+  <h1>{{ page.title }}</h1>
+  {% if page.copertina %}<img class="copertina" src="{{ page.copertina | relative_url }}" alt="">{% endif %}
+  {{ content }}
+  {% if page.youtube %}<p><a class="bottone" href="https://youtu.be/{{ page.youtube }}">{{ ui.watch }}</a></p>{% endif %}
+  {% if page.instagram %}<p><a class="bottone" href="{{ page.instagram }}">Instagram</a></p>{% endif %}
+</article>
+<p><a href="{{ ui.nav[0].url | relative_url }}">{{ ui.all }}</a></p>

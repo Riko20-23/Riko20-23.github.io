@@ -1,0 +1,10 @@
+- titolo:
+    it: Stabilizzazione video con dati inerziali
+    en: Video stabilization with inertial data
+  stato:
+    it: In programma
+    en: Planned
+  descrizione:
+    it: Usare il giroscopio di una action cam per stabilizzare il video con una pipeline scritta da me, confrontata con Gyroflow.
+    en: Using an action camera's gyroscope to stabilize video with a pipeline I wrote myself, compared against Gyroflow.
+  link: ""

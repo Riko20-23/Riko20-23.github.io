@@ -1,0 +1,30 @@
+it:
+  nav:
+    - {label: Racconti, url: /racconti/}
+    - {label: Foto, url: /foto/}
+    - {label: Video, url: /video/}
+    - {label: Progetti, url: /progetti/}
+    - {label: Chi sono, url: /chi-sono/}
+  home: /
+  altlabel: English
+  latest: Ultimi racconti
+  all: "← Tutti i racconti"
+  watch: Guarda il video
+  code: Vai al codice →
+  novideo: Il primo video è in montaggio.
+  tagline: Viaggi, corsa e ingegneria
+en:
+  nav:
+    - {label: Stories, url: /en/stories/}
+    - {label: Photos, url: /en/photos/}
+    - {label: Videos, url: /en/videos/}
+    - {label: Projects, url: /en/projects/}
+    - {label: About, url: /en/about/}
+  home: /en/
+  altlabel: Italiano
+  latest: Latest stories
+  all: "← All stories"
+  watch: Watch the video
+  code: See the code →
+  novideo: The first video is being edited.
+  tagline: Travel, running and engineering

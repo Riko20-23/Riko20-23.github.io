@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+{% assign lang = page.lang | default: "it" %}
+{% assign ui = site.data.ui[lang] %}
+{% if lang == "it" %}{% assign altlang = "en" %}{% else %}{% assign altlang = "it" %}{% endif %}
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="{{ '/assets/css/stile.css' | relative_url }}">
+  {% if page.alternate %}<link rel="alternate" hreflang="{% if lang == 'it' %}en{% else %}it{% endif %}" href="{{ page.alternate | absolute_url }}">{% endif %}
+  {% seo %}
+  {% feed_meta %}
+</head>
+<body>
+  <header class="testata">
+    <a class="logo" href="{{ ui.home | relative_url }}">{{ site.title }}</a>
+    <nav>
+      {% for v in ui.nav %}<a href="{{ v.url | relative_url }}"{% if page.url == v.url %} aria-current="page"{% endif %}>{{ v.label }}</a>{% endfor %}
+      <a class="lingua" href="{{ page.alternate | default: site.data.ui[altlang].home | default: '/' | relative_url }}">{{ ui.altlabel }}</a>
+    </nav>
+  </header>
+  <main>{{ content }}</main>
+  <footer>
+    <span>© {{ site.time | date: "%Y" }} {{ site.title }}</span>
+    <span class="social">
+      {% for s in site.social %}{% if s[1] != "" %}<a href="{{ s[1] }}" rel="me">{{ s[0] | capitalize }}</a>{% endif %}{% endfor %}
+    </span>
+  </footer>
+</body>
+</html>

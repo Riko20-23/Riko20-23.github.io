@@ -1,0 +1,13 @@
+---
+layout: page
+lang: it
+title: Foto
+permalink: /foto/
+alternate: /en/photos/
+intro: Una selezione, non l'archivio intero.
+---
+<div class="griglia">
+  {% for f in site.data.foto %}
+  <figure><img loading="lazy" src="{{ f.file | prepend: '/assets/foto/' | relative_url }}" alt="{{ f.it }}"><figcaption>{{ f.it }}</figcaption></figure>
+  {% endfor %}
+</div>

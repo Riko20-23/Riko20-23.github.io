@@ -1,0 +1,16 @@
+---
+layout: default
+lang: en
+permalink: /en/
+alternate: /
+---
+{% assign ui = site.data.ui.en %}
+<section class="apertura">
+  <h1>Stories gathered on foot, on the run and at the computer.</h1>
+  <p class="intro">Photos and full stories live here. Videos are on YouTube and Instagram, code is on GitHub.</p>
+</section>
+<h2>{{ ui.latest }}</h2>
+<div class="griglia">
+  {% assign articoli = site.posts | where: "lang", "en" %}
+  {% for post in articoli limit:3 %}{% include scheda.html post=post %}{% endfor %}
+</div>

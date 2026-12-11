@@ -1,0 +1,16 @@
+---
+layout: page
+lang: en
+title: Projects
+permalink: /en/projects/
+alternate: /progetti/
+intro: Code and experiments, with the repository when there is one.
+---
+{% for p in site.data.progetti %}
+<section class="progetto">
+  <p class="meta">{{ p.stato[page.lang] }}</p>
+  <h2>{{ p.titolo[page.lang] }}</h2>
+  <p>{{ p.descrizione[page.lang] }}</p>
+  {% if p.link and p.link != "" %}<a href="{{ p.link }}">{{ site.data.ui.en.code }}</a>{% endif %}
+</section>
+{% endfor %}

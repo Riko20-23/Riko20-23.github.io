@@ -1,0 +1,12 @@
+---
+layout: page
+lang: en
+title: Stories
+permalink: /en/stories/
+alternate: /racconti/
+intro: Trips, runs and things learned along the way.
+---
+<div class="griglia">
+  {% assign articoli = site.posts | where: "lang", "en" %}
+  {% for post in articoli %}{% include scheda.html post=post %}{% endfor %}
+</div>

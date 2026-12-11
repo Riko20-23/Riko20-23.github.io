@@ -1,0 +1,16 @@
+---
+layout: page
+lang: it
+title: Video
+permalink: /video/
+alternate: /en/videos/
+intro: I montaggi lunghi su YouTube, i trailer su Instagram.
+---
+{% if site.data.video.size > 0 %}
+{% for v in site.data.video %}
+<h2>{{ v.titolo[page.lang] }}</h2>
+<iframe class="video" src="https://www.youtube-nocookie.com/embed/{{ v.id }}" title="{{ v.titolo[page.lang] }}" allowfullscreen loading="lazy"></iframe>
+{% endfor %}
+{% else %}
+<p>{{ site.data.ui.it.novideo }}</p>
+{% endif %}

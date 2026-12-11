@@ -1,0 +1,24 @@
+# ====== MODIFICA QUI I TUOI DATI ======
+title: IvanMoi
+tagline: Viaggi, corsa e ingegneria
+description: Foto, racconti e progetti / Photos, stories and projects.
+lang: it
+timezone: Europe/Rome
+
+url: ""        # es. https://tuonome.github.io
+baseurl: ""    # lascia vuoto se il repository si chiama tuonome.github.io
+
+# Incolla i link completi: quelli vuoti non compaiono sul sito
+social:
+  github: ""
+  youtube: ""
+  instagram: ""
+  medium: ""
+# ======================================
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-feed
+exclude:
+  - LEGGIMI.md
+  - strumenti
